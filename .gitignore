@@ -1,0 +1,17 @@
+# Local working files, logs, screenshots, and board readbacks
+/work/
+*.log
+.env
+.env.*
+*.local
+
+# Build outputs are distributed separately from source
+*.exe
+*.bin
+*.elf
+*.map
+*.zip
+*.pdb
+bin/
+obj/
+.vs/

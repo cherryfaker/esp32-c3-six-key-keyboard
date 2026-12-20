@@ -1,0 +1,43 @@
+ESP32-C3 Six-Key Keyboard Noncommercial + No Claude License
+
+Copyright 2026 cherryfaker
+
+Subject to the conditions below, permission is granted free of charge to any
+person obtaining a copy of this software and associated documentation files
+(the "Software") to use, copy, modify, and distribute the Software and modified
+versions solely for noncommercial purposes.
+
+A noncommercial purpose is one that is not directed toward commercial
+advantage, business operations, or monetary compensation. Selling the Software,
+using it in a commercial product or service, or using it for internal business
+operations is not permitted under this License, even if no fee is charged for
+the Software itself. Commercial use requires separate written permission from
+the copyright holder.
+
+The copyright notice and this entire License must be included with all copies
+or substantial portions of the Software. Distribution is permitted only under
+these terms for material covered by this License.
+
+As a condition of the rights granted under this License, You may not use
+Claude, Claude Code, or any other tool developed by Anthropic, PBC to make
+material contributions that are incorporated into the Software. You may use
+such tools for activities that do not result in material being incorporated
+into the Software, including review, exploration, and research.
+
+For purposes of this License, a "material contribution" includes source code,
+patches, tests, documentation, examples, configuration, or other expressive
+material generated, materially revised, or adapted from output produced by
+such tools and intended to be merged into, distributed with, or otherwise
+included in the Software. Material adapted from such output is included even
+if it has been modified, reformatted, translated, or refactored.
+
+Any failure to comply with the conditions of this License terminates the
+rights granted to You under this License with respect to the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
